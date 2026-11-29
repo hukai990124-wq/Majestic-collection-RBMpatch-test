@@ -1,11 +1,35 @@
 # RBM Balance Updates
 
-最新更新 / Latest / 最新：2026-11-26
+最新更新 / Latest / 最新：2026-11-30
 
 点击语言标题展开或收起。 / Click a language to expand or collapse. / 言語名をクリックして開閉してください。
 
 <details>
 <summary><strong>简体中文</strong></summary>
+
+## RBM 补齐记录：2026-11-30
+
+### 皇家征服者肩甲、火枪手帽、旗帜枪
+
+新增 3 条规则：
+
+- 皇家征服者肩甲 mc_royal_conqueror_pauldron 的 body_armor：原始 25、5 kg、Plate，与其他板甲肩甲逐项相同，取 40。
+- 西班牙方阵火枪手帽 mc_tercio_musketeers_hat 的 head_armor：原始 23、布帽，参照 RBM 的 merchants_hat 档，取 6（与 peaky_hat、landsknecht_hat 同档）。
+- 旗帜枪枪头 banner_lance_point 的 Thrust：原始 3.2、Pierce，与轻型竞技枪头同档，取 1.30。旗帜枪打击长度 322.22 cm 由 fbx 实测（枪杆跨度 3.2222 × 100），拼接距离按 terciopike 的标定方式量得。
+
+| 类别 | 物品/字段 | 新目标值 | 参考与依据 |
+| --- | --- | --- | --- |
+| 装备 | mc_royal_conqueror_pauldron/body_armor | 40 | 原始 25、5 kg、Plate，同其他板甲肩甲 |
+| 装备 | mc_tercio_musketeers_hat/head_armor | 6 | 原始 23、布帽，同 RBM merchants_hat |
+| 武器 | banner_lance_point/Thrust | 1.30 | 原始 3.2、Pierce，同 light_jousting_point |
+
+### 校验结果
+
+`rbm_compat_items.xslt` 规则共 112 条、`rbm_compat_pieces.xslt` 共 33 条。主模组 74 件装备、21 把组合武器、61 个锻造部件 100% 覆盖，无遗漏项、无部分覆盖项、无孤儿规则。XSLT 实际转换校验：112 个防护字段与 33 个伤害系数全部按规则生效。
+
+中文名称校验目前会拦下 mc_terciopikeman_pauldron（大方阵长矛兵肩甲正在返工，名称待补），该项与本次规则无关。
+
+---
 
 ## RBM 补齐记录：2026-11-26
 
@@ -380,6 +404,30 @@ tools/verify_patch.ps1：44 件装备、14 把组合武器、39 个部件、97 �
 <details>
 <summary><strong>English</strong></summary>
 
+## RBM compatibility additions: 2026-11-30
+
+### Royal Conqueror pauldron, Musketeers hat and banner lance
+
+Three new rules:
+
+- Royal Conqueror pauldron (mc_royal_conqueror_pauldron), body_armor: base 25 at 5 kg, plate, matching the other plate shoulders, so it takes 40.
+- Tercio Musketeers hat (mc_tercio_musketeers_hat), head_armor: base 23, cloth hat, referenced to the RBM merchants_hat tier, so it takes 6 (same as peaky_hat and landsknecht_hat).
+- Banner lance point (banner_lance_point), Thrust: base 3.2, Pierce, same tier as the light jousting lance point, so it takes 1.30. The 322.22 cm striking length was measured from the fbx (shaft span 3.2222 x 100); join distances follow the terciopike convention.
+
+| Kind | Item / field | Target | Reference and rationale |
+| --- | --- | --- | --- |
+| items | mc_royal_conqueror_pauldron/body_armor | 40 | Base 25 at 5 kg, Plate; same as other plate shoulders |
+| items | mc_tercio_musketeers_hat/head_armor | 6 | Base 23, cloth hat; same as RBM merchants_hat |
+| pieces | banner_lance_point/Thrust | 1.30 | Base 3.2, Pierce; same as light_jousting_point |
+
+### Verification
+
+`rbm_compat_items.xslt` holds 112 rules and `rbm_compat_pieces.xslt` 33. The base module's 74 equipment items, 21 crafted weapons and 61 crafting pieces are covered 100%, with no gaps, no partial coverage and no orphan rules. XSLT transformation checks: all 112 protection fields and 33 damage factors apply as intended.
+
+The Chinese name check currently flags mc_terciopikeman_pauldron (the pikeman pauldron is being reworked and its name is pending). This is unrelated to the rules added here.
+
+---
+
 ## RBM compatibility additions: 2026-11-26
 
 ### Two plumed Maximilian heavy helmets
@@ -744,6 +792,30 @@ tools/verify_patch.ps1 passed for 44 equipment items, 14 crafted weapons, 39 cra
 
 <details>
 <summary><strong>日本語</strong></summary>
+
+## RBM 互換設定の補完記録：2026-11-30
+
+### ロイヤル・コンケラー肩甲、火槍兵帽、旗槍
+
+新規ルール 3 件：
+
+- ロイヤル・コンケラー肩甲 mc_royal_conqueror_pauldron の防御値：元の値 25・5 kg・プレートで他のプレート肩甲と一致するため、40 を適用。
+- テルシオ火槍兵帽 mc_tercio_musketeers_hat の防御値：元の値 23・布帽、RBM の merchants_hat 帯を参照し、6 を適用（peaky_hat や landsknecht_hat と同帯）。
+- 旗槍の槍先 banner_lance_point の Thrust：元の値 3.2・貫通で軽量競技槍の槍先と同帯のため、1.30 を適用。打撃長 322.22 cm は fbx から実測（槍杆の跨度 3.2222 × 100）、 結合距離は terciopike の方式に従っています。
+
+| 種別 | アイテム / 項目 | 目標値 | 参考と根拠 |
+| --- | --- | --- | --- |
+| items | mc_royal_conqueror_pauldron/body_armor | 40 | 元の値 25・5 kg・プレート。他のプレート肩甲と同じ |
+| items | mc_tercio_musketeers_hat/head_armor | 6 | 元の値 23・布帽。RBM の merchants_hat と同じ |
+| pieces | banner_lance_point/Thrust | 1.30 | 元の値 3.2・貫通。light_jousting_point と同じ |
+
+### 検証結果
+
+`rbm_compat_items.xslt` は 112 件、`rbm_compat_pieces.xslt` は 33 件のルールを持ちます。本体 MOD の装備 74 点・組み立て式武器 21 点・鍛冶パーツ 61 点を 100% カバーし、未対応・部分対応・孤立ルールはありません。XSLT の実変換検証では、防御値 112 項目とダメージ係数 33 項目がすべて意図どおり適用されています。
+
+中国語名称の検査は現在 mc_terciopikeman_pauldron で停止します（長槍兵の肩甲は作り直し中で名称が未設定）。今回追加したルールとは無関係です。
+
+---
 
 ## RBM 互換設定の補完記録：2026-11-26
 

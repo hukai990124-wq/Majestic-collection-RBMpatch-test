@@ -21,6 +21,9 @@
         <xsl:when test="$key='mc_royal_conqueror_cuirass/body_armor'">110</xsl:when>
         <xsl:when test="$key='mc_royal_conqueror_cuirass/leg_armor'">35</xsl:when>
         <xsl:when test="$key='mc_royal_conqueror_gauntlets/arm_armor'">45</xsl:when>
+        <!-- 2026-11-29: Royal Conqueror pauldron. Base body 25 at 5 kg, plate,
+             identical to the other plate shoulders, so it takes the same 40. -->
+        <xsl:when test="$key='mc_royal_conqueror_pauldron/body_armor'">40</xsl:when>
         <xsl:when test="$key='mc_royal_conqueror_boots/leg_armor'">46</xsl:when>
         <xsl:when test="$key='mc_gilded_acanthus_gauntlets/arm_armor'">55</xsl:when>
         <xsl:when test="$key='mc_gilded_acanthus_plate/head_armor'">30</xsl:when>
@@ -105,6 +108,9 @@
         <xsl:when test="$key='mc_peaky_gloves/arm_armor'">24</xsl:when>
         <xsl:when test="$key='mc_landsknecht_doppelsoldner_helmet/head_armor'">120</xsl:when>
         <xsl:when test="$key='mc_landsknecht_hat/head_armor'">6</xsl:when>
+        <!-- 2026-11-29: Tercio musketeer hat, a cloth hat like the Landsknecht
+             hat and Peaky hat, so it takes the same 6 (RBM merchants_hat tier). -->
+        <xsl:when test="$key='mc_tercio_musketeers_hat/head_armor'">6</xsl:when>
         <xsl:when test="$key='mc_doppelsoldner_shoes/leg_armor'">46</xsl:when>
         <xsl:when test="$key='mc_landsknecht_doppelsoldner_lite_plate/head_armor'">20</xsl:when>
         <xsl:when test="$key='mc_landsknecht_doppelsoldner_lite_plate/body_armor'">105</xsl:when>

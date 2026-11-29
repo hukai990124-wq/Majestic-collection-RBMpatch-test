@@ -31,6 +31,9 @@
         <xsl:when test="$key='vaegir_ritual_blade/Swing'">1.25</xsl:when>
         <!-- 2026-10-25: current base-module coverage; see BALANCE_UPDATES.md. -->
         <xsl:when test="$key='light_jousting_point/Thrust'">1.30</xsl:when>
+        <!-- 2026-11-30: banner lance point. Base 3.2, identical to the light
+             jousting lance point, so it takes the same 1.30. -->
+        <xsl:when test="$key='banner_lance_point/Thrust'">1.30</xsl:when>
         <xsl:when test="$key='maximilian_rondel_blade/Thrust'">1.00</xsl:when>
         <xsl:when test="$key='maximilian_rondel_blade/Swing'">0.90</xsl:when>
         <xsl:when test="$key='gilded_crescent_blade/Thrust'">1.00</xsl:when>

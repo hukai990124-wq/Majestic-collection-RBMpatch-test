@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
 
-Updated on 2026-11-26. Patch version: v1.3.12. This update adds RBM compatibility for the two plumed Maximilian heavy helmets (closed-face and open-face) added to the base mod. The previous version covered the open-face helmet and removed two sol test items. Official XML data from RBM v4.5.4 / Bannerlord v1.4.8 is used as a reference. RBM is not installed on the development machine. XML/XSLT transformation checks have passed; gameplay balance has not been tested in game.
+Updated on 2026-11-30. Patch version: v1.3.13. This update adds RBM compatibility for three new items: the Royal Conqueror pauldron, the Tercio Musketeers hat and the banner lance. The previous version covered the two plumed Maximilian heavy helmets and the schwur sword. Official XML data from RBM v4.5.4 / Bannerlord v1.4.8 is used as a reference. RBM is not installed on the development machine. XML/XSLT transformation checks have passed; gameplay balance has not been tested in game.
 
 ## Installation and load order
 
@@ -12,6 +12,9 @@ Enable them in this order: RBM → MajesticCollection → MajesticCollection_RBM
 
 ## What's included in this update
 
+- Adds 1 damage rule for the banner lance point (Thrust 1.30). Base 3.2, Pierce, same tier as the light jousting lance point. The 322.22 cm striking length was measured from the fbx.
+- Adds 1 rule for the Tercio Musketeers hat (head 6). Cloth hat tier, same as RBM merchants_hat.
+- Adds 1 rule for the Royal Conqueror pauldron (body 40). Base 25 at 5 kg, plate, same as the other plate shoulders.
 - Adds 2 damage rules for the two-handed sword schwur (Thrust 1.10 / Swing 1.35), the same tier as klingenmeister.
 - Adds 2 rules for the two plumed Maximilian heavy helmets: mc_maximilian_heavy_helmet_plume (closed-face) and mc_maximilian_heavy_helmet_open_plume (open-face). Both have base 60 at 4 kg, plate, identical to the unplumed versions, so both take the same 130.
 - Adds 1 rule for the open-face Maximilian heavy helmet (mc_maximilian_heavy_helmet_open). Base value 60 at 4 kg, plate, identical to the closed-face version, so it takes the same 130.
@@ -32,7 +35,7 @@ Enable them in this order: RBM → MajesticCollection → MajesticCollection_RBM
 - Adds 10 rules covering the 6 Tercio series items: elite helmet, elite cuirass, elite shoulders, elite boots, elite gauntlets, and pikeman cuirass.
 - Every target value reuses an existing rule whose base-module protection value is identical, so no new balance judgement is introduced.
 - Removes 14 legacy rules that pointed at items no longer present in the base mod: the old knightly series, the gold_maxmilian series, and two ids that have since been renamed. No orphan rules remain.
-- Covers the base mod's 73 equipment items, 20 crafted weapons, and 59 crafting pieces; 110 protection fields and 32 damage factors, with no gaps and no partial coverage.
+- Covers the base mod's 74 equipment items, 21 crafted weapons, and 61 crafting pieces; 112 protection fields and 33 damage factors, with no gaps and no partial coverage.
 - Item and piece names follow the base mod's Chinese translations. The gilded dragon sword remains two-handed only.
 - Starting with this version, the patch is released under the **MIT License**; see [LICENSE](LICENSE).
 
