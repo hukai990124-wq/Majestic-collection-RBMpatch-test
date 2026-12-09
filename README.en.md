@@ -2,7 +2,7 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md)
 
-Updated on 2026-11-30. Patch version: v1.3.13. This update adds RBM compatibility for three new items: the Royal Conqueror pauldron, the Tercio Musketeers hat and the banner lance. The previous version covered the two plumed Maximilian heavy helmets and the schwur sword. Official XML data from RBM v4.5.4 / Bannerlord v1.4.8 is used as a reference. RBM is not installed on the development machine. XML/XSLT transformation checks have passed; gameplay balance has not been tested in game.
+Updated on 2026-12-10. Patch version: v1.3.14. This update adds compatibility for the full Jousting Champion set (helmet, cuirass, cape, boots and gauntlets), the Tercio Musketeers jacket and the Tercio Musketeers bandolier: 11 protection rules in total. Every target reuses a tier that already exists in this patch; no new balance judgement is introduced. Official XML data from RBM v4.5.4 / Bannerlord v1.4.8 is used as a reference. RBM is not installed on the development machine. XML/XSLT transformation checks have passed; gameplay balance has not been tested in game.
 
 ## Installation and load order
 
@@ -12,6 +12,13 @@ Enable them in this order: RBM → MajesticCollection → MajesticCollection_RBM
 
 ## What's included in this update
 
+- Adds 1 rule for the Jousting Champion Helmet (head 130). Base 60 at 4 kg, plate, identical to the Maximilian jousting helmet.
+- Adds 3 rules for the Jousting Champion Armor (head 30 / body 120 / leg 45). Base 15/65/20 at 20 kg, plate, identical to the gilded acanthus and Maximilian body armour.
+- Adds 1 rule for the Jousting Champion Cape (body 40). Base 25 at 5 kg, plate, same as the Maximilian pauldron.
+- Adds 1 rule for the Jousting Champion Boots (leg 55). Base 30 at 3.5 kg, plate, same as the Maximilian heavy boots.
+- Adds 1 rule for the Jousting Champion Gauntlets (arm 55). Base 30 at 1.5 kg, plate, same as the Maximilian gauntlets.
+- Adds 3 rules for the Tercio Musketeers jacket (head 0 / body 14 / leg 14). Base 10/45/15 at 0.5 kg, cloth, identical to the Landsknecht cloth.
+- Adds 1 rule for the Tercio Musketeers bandolier (body 25). Base 15 at 1.5 kg, leather; between the cloth 14 and the plate pauldron 30.
 - Adds 1 damage rule for the banner lance point (Thrust 1.30). Base 3.2, Pierce, same tier as the light jousting lance point. The 322.22 cm striking length was measured from the fbx.
 - Adds 1 rule for the Tercio Musketeers hat (head 6). Cloth hat tier, same as RBM merchants_hat.
 - Adds 1 rule for the Royal Conqueror pauldron (body 40). Base 25 at 5 kg, plate, same as the other plate shoulders.
@@ -35,7 +42,7 @@ Enable them in this order: RBM → MajesticCollection → MajesticCollection_RBM
 - Adds 10 rules covering the 6 Tercio series items: elite helmet, elite cuirass, elite shoulders, elite boots, elite gauntlets, and pikeman cuirass.
 - Every target value reuses an existing rule whose base-module protection value is identical, so no new balance judgement is introduced.
 - Removes 14 legacy rules that pointed at items no longer present in the base mod: the old knightly series, the gold_maxmilian series, and two ids that have since been renamed. No orphan rules remain.
-- Covers the base mod's 74 equipment items, 21 crafted weapons, and 61 crafting pieces; 112 protection fields and 33 damage factors, with no gaps and no partial coverage.
+- Covers the base mod's 81 equipment items, 21 crafted weapons, and 63 crafting pieces; 123 protection fields and 33 damage factors, with no gaps and no partial coverage.
 - Item and piece names follow the base mod's Chinese translations. The gilded dragon sword remains two-handed only.
 - Starting with this version, the patch is released under the **MIT License**; see [LICENSE](LICENSE).
 

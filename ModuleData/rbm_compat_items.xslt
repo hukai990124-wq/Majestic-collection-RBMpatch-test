@@ -84,6 +84,19 @@
         <xsl:when test="$key='mc_maxmilian_shoulders/body_armor'">40</xsl:when>
         <xsl:when test="$key='mc_maximilian_heavy_boots/leg_armor'">55</xsl:when>
         <xsl:when test="$key='mc_maximilian_jousting_helmet/head_armor'">130</xsl:when>
+        <!-- 2026-12-08: Jousting Champion Helmet, plate head 60 / 4 kg,
+             same class as the Maximilian jousting helmet -> 130. -->
+        <xsl:when test="$key='mc_jousting_champion_helmet/head_armor'">130</xsl:when>
+        <!-- 2026-12-08: Jousting Champion Armor, plate 65/20 at 20 kg,
+             same class as the gilded acanthus and Maximilian plates -> 30/120/45. -->
+        <xsl:when test="$key='mc_jousting_champion_armor/head_armor'">30</xsl:when>
+        <xsl:when test="$key='mc_jousting_champion_armor/body_armor'">120</xsl:when>
+        <xsl:when test="$key='mc_jousting_champion_armor/leg_armor'">45</xsl:when>
+        <xsl:when test="$key='mc_jousting_champion_cape/body_armor'">40</xsl:when>
+        <xsl:when test="$key='mc_jousting_champion_boots/leg_armor'">55</xsl:when>
+        <!-- 2026-12-10: Jousting Champion Gauntlets, plate arm 30 like the Maximilian
+             and gilded acanthus gauntlets -> 55. -->
+        <xsl:when test="$key='mc_jousting_champion_gauntlets/arm_armor'">55</xsl:when>
         <xsl:when test="$key='mc_maximilian_heavy_helmet/head_armor'">130</xsl:when>
         <!-- 2026-11-26: plumed variants of the heavy helmet. Identical
              head 60, 4 kg and Plate material, so both take the same 130. -->
@@ -111,6 +124,13 @@
         <!-- 2026-11-29: Tercio musketeer hat, a cloth hat like the Landsknecht
              hat and Peaky hat, so it takes the same 6 (RBM merchants_hat tier). -->
         <xsl:when test="$key='mc_tercio_musketeers_hat/head_armor'">6</xsl:when>
+        <!-- 2026-12-08: Tercio musketeer jacket. Same class as mc_landsknecht_cloth
+             (cloth, 0.5 kg, base 45/15/10) -> same RBM values 0/14/14. -->
+        <xsl:when test="$key='mc_tercio_musketeers_cloth/head_armor'">0</xsl:when>
+        <xsl:when test="$key='mc_tercio_musketeers_cloth/body_armor'">14</xsl:when>
+        <xsl:when test="$key='mc_tercio_musketeers_cloth/leg_armor'">14</xsl:when>
+        <!-- 2026-12-10: musketeer bandolier, leather body 15 -> 25 (between cloth 14 and pauldron 30). -->
+        <xsl:when test="$key='mc_tercio_musketeers_bandolier/body_armor'">25</xsl:when>
         <xsl:when test="$key='mc_doppelsoldner_shoes/leg_armor'">46</xsl:when>
         <xsl:when test="$key='mc_landsknecht_doppelsoldner_lite_plate/head_armor'">20</xsl:when>
         <xsl:when test="$key='mc_landsknecht_doppelsoldner_lite_plate/body_armor'">105</xsl:when>

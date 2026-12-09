@@ -1,11 +1,45 @@
 # RBM Balance Updates
 
-最新更新 / Latest / 最新：2026-11-30
+最新更新 / Latest / 最新：2026-12-10
 
 点击语言标题展开或收起。 / Click a language to expand or collapse. / 言語名をクリックして開閉してください。
 
 <details>
 <summary><strong>简体中文</strong></summary>
+
+## RBM 补齐记录：2026-12-10
+
+### 竞技冠军整套、火枪手夹克与子弹带
+
+新增 11 条规则：
+
+- 竞技冠军头盔 mc_jousting_champion_helmet 的 head_armor：原始 60、4 kg、Plate，与马克西米利安竞技头盔逐项相同，取 130。
+- 竞技冠军胸甲 mc_jousting_champion_armor 的头/身/腿：原始 15/65/20、20 kg、Plate，与镀金花草纹胸甲、马克西米利安战甲逐项相同，取 30/120/45。
+- 竞技冠军护肩 mc_jousting_champion_cape 的 body_armor：原始 25、5 kg、Plate，与马克西米利安肩甲相同，取 40。
+- 竞技冠军战靴 mc_jousting_champion_boots 的 leg_armor：原始 30、3.5 kg、Plate，与马克西米利安重型战靴相同，取 55。
+- 竞技冠军护手 mc_jousting_champion_gauntlets 的 arm_armor：原始 30、1.5 kg、Plate，与马克西米利安护手相同，取 55。
+- 大方阵火枪手夹克 mc_tercio_musketeers_cloth 的头/身/腿：原始 10/45/15、0.5 kg、Cloth，与国土佣仆布衣逐项相同，取 0/14/14。
+- 大方阵火枪手子弹带 mc_tercio_musketeers_bandolier 的 body_armor：原始 15、1.5 kg、Leather，取值介于布衣 14 与板甲肩甲 30 之间，取 25。
+
+| 类别 | 物品/字段 | 新目标值 | 参考与依据 |
+| --- | --- | --- | --- |
+| 装备 | mc_jousting_champion_helmet/head_armor | 130 | 同马克西米利安竞技头盔 |
+| 装备 | mc_jousting_champion_armor/head_armor | 30 | 同镀金花草纹胸甲 |
+| 装备 | mc_jousting_champion_armor/body_armor | 120 | 同上 |
+| 装备 | mc_jousting_champion_armor/leg_armor | 45 | 同上 |
+| 装备 | mc_jousting_champion_cape/body_armor | 40 | 同马克西米利安肩甲 |
+| 装备 | mc_jousting_champion_boots/leg_armor | 55 | 同马克西米利安重型战靴 |
+| 装备 | mc_jousting_champion_gauntlets/arm_armor | 55 | 同马克西米利安护手 |
+| 装备 | mc_tercio_musketeers_cloth/head_armor | 0 | 同国土佣仆布衣 |
+| 装备 | mc_tercio_musketeers_cloth/body_armor | 14 | 同上 |
+| 装备 | mc_tercio_musketeers_cloth/leg_armor | 14 | 同上 |
+| 装备 | mc_tercio_musketeers_bandolier/body_armor | 25 | 皮革轻甲，插值于布衣 14 与肩甲 30 之间 |
+
+### 校验结果
+
+`rbm_compat_items.xslt` 规则共 123 条、`rbm_compat_pieces.xslt` 共 33 条。主模组 81 件装备、21 把组合武器、63 个锻造部件 100% 覆盖，无遗漏项、无部分覆盖项、无孤儿规则。XSLT 实际转换校验：123 个防护字段与 33 个伤害系数全部按规则生效。
+
+---
 
 ## RBM 补齐记录：2026-11-30
 
@@ -404,6 +438,26 @@ tools/verify_patch.ps1：44 件装备、14 把组合武器、39 个部件、97 �
 <details>
 <summary><strong>English</strong></summary>
 
+## RBM compatibility additions: 2026-12-10
+
+### Jousting Champion set, musketeer jacket and bandolier
+
+11 protection rules added:
+
+- Jousting Champion Helmet head_armor: base 60 at 4 kg, plate, identical to the Maximilian jousting helmet -> 130.
+- Jousting Champion Armor head/body/leg: base 15/65/20 at 20 kg, plate, identical to the gilded acanthus and Maximilian body armour -> 30/120/45.
+- Jousting Champion Cape body_armor: base 25 at 5 kg, plate, same as the Maximilian pauldron -> 40.
+- Jousting Champion Boots leg_armor: base 30 at 3.5 kg, plate, same as the Maximilian heavy boots -> 55.
+- Jousting Champion Gauntlets arm_armor: base 30 at 1.5 kg, plate, same as the Maximilian gauntlets -> 55.
+- Tercio Musketeers jacket head/body/leg: base 10/45/15 at 0.5 kg, cloth, identical to the Landsknecht cloth -> 0/14/14.
+- Tercio Musketeers bandolier body_armor: base 15 at 1.5 kg, leather; interpolated between the cloth 14 and the plate pauldron 30 -> 25.
+
+### Verification
+
+`rbm_compat_items.xslt` holds 123 rules and `rbm_compat_pieces.xslt` 33. All 81 equipment items, 21 crafted weapons and 63 crafting pieces of the base mod are covered, with no gaps, no partial coverage and no orphan rules. The XSLT run applies all 123 protection fields and 33 damage factors.
+
+---
+
 ## RBM compatibility additions: 2026-11-30
 
 ### Royal Conqueror pauldron, Musketeers hat and banner lance
@@ -792,6 +846,26 @@ tools/verify_patch.ps1 passed for 44 equipment items, 14 crafted weapons, 39 cra
 
 <details>
 <summary><strong>日本語</strong></summary>
+
+## RBM 互換設定の補完記録：2026-12-10
+
+### 競技冠軍セット、火槍兵ジャケット、弾帯
+
+防御ルールを 11 件追加しました。
+
+- 競技冠軍兜 head_armor：元の値 60・4 kg・プレート、マクシミリアン競技兜と一致 → 130。
+- 競技冠軍胸甲 頭/胴/脚：元の値 15/65/20・20 kg・プレート、金装アカンサス胸甲と一致 → 30/120/45。
+- 競技冠軍肩甲 body_armor：元の値 25・5 kg・プレート、マクシミリアン肩甲と同じ → 40。
+- 競技冠軍戦靴 leg_armor：元の値 30・3.5 kg・プレート、マクシミリアン重型戦靴と同じ → 55。
+- 競技冠軍籠手 arm_armor：元の値 30・1.5 kg・プレート、マクシミリアン籠手と同じ → 55。
+- テルシオ火槍兵ジャケット 頭/胴/脚：元の値 10/45/15・0.5 kg・クロス、ランツクネヒト布衣と一致 → 0/14/14。
+- テルシオ火槍兵弾帯 body_armor：元の値 15・1.5 kg・レザー、布衣 14 とプレート肩甲 30 の中間値 → 25。
+
+### 検証結果
+
+`rbm_compat_items.xslt` は 123 件、`rbm_compat_pieces.xslt` は 33 件のルールを持ちます。本体 MOD の装備 81 点、組み立て式武器 21 点、鍛冶パーツ 63 点を 100% カバーし、未対応・部分対応・孤立ルールはありません。XSLT の実変換で防御値 123 項目とダメージ係数 33 項目がすべて適用されることを確認しました。
+
+---
 
 ## RBM 互換設定の補完記録：2026-11-30
 
